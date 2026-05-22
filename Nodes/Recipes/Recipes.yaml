@@ -1,2 +1,127 @@
 Name: Recipes
 Type: RecipesCategoryFolder
+Children:
+- Name: LegacyRecipeSchema1
+  Id: g=636bd2ad9a811a526d9abb90a83d31e1
+  Type: RecipeSchema
+  Children:
+  - Name: Root
+    Type: BaseObjectType
+    Children:
+    - Name: sequence_1
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: sequence_2
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: sequence_3
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: sequence_4
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: sequence_5
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: sequence_6
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: sequence_7
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: sequence_8
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: sequence_9
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: sequence_10
+      Type: BaseDataVariableType
+      DataType: Int32
+  - Class: Reference
+    Target: ns=9;i=27
+    Direction: Forward
+  - Class: Reference
+    Target: ns=9;i=33
+    Direction: Forward
+  - Class: Reference
+    Target: ns=9;i=31
+    Direction: Forward
+  - Class: Reference
+    Target: ns=9;i=44
+    Direction: Forward
+  - Class: Reference
+    Target: ns=9;i=35
+    Direction: Forward
+  - Class: Reference
+    Target: ns=9;i=37
+    Direction: Forward
+  - Class: Reference
+    Target: ns=9;i=76
+    Direction: Forward
+  - Class: Reference
+    Target: ns=9;i=53
+    Direction: Forward
+  - Class: Reference
+    Target: ns=9;i=62
+    Direction: Forward
+  - Class: Reference
+    Target: ns=9;i=55
+    Direction: Forward
+  - Class: Reference
+    Target: ns=9;i=58
+    Direction: Forward
+  - Class: Reference
+    Target: ns=9;i=60
+    Direction: Forward
+  - Name: Store
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/simple_recipe_example/DataStores/EmbeddedDatabase1"
+    Children:
+    - Name: Kind
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/Store"
+  - Name: TargetNode
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/simple_recipe_example/Model/MyRecipe"
+    Children:
+    - Name: Kind
+      Type: PropertyType
+      DataType: NodeId
+  - Name: EditModel
+    Id: g=47237d3b61c6436de504a0bc9e7fcb0a
+    Type: BaseObjectType
+    Children:
+    - Name: sequence_1
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: sequence_2
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: sequence_3
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: sequence_4
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: sequence_5
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: sequence_6
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: sequence_7
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: sequence_8
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: sequence_9
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: sequence_10
+      Type: BaseDataVariableType
+      DataType: Int32

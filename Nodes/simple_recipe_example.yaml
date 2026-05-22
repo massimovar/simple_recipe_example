@@ -65,3 +65,12 @@ Children:
 - File: Retentivity/Retentivity.yaml
 - Name: RuntimeOptimization
   Type: PropertyGroup
+- Name: LegacyRecipeSchema1
+  Type: Alias
+  DataType: NodeId
+  Value: "/Objects/simple_recipe_example/Recipes/LegacyRecipeSchema1/EditModel"
+  Children:
+  - Name: Kind
+    Type: PropertyType
+    DataType: NodeId
+    Value: "/Objects/simple_recipe_example/Recipes/LegacyRecipeSchema1/EditModel"

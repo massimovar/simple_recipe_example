@@ -1,2 +1,104 @@
 Name: Model
 Type: ModelCategoryFolder
+Children:
+- Class: DataType
+  Name: choices
+  Id: g=79e8686108a5723eb52fb4f3a6d33a90
+  Supertype: Enumeration
+  EnumDefinition: 
+   {
+    "Name": "choices",
+    "DataType": {
+     "IdType": 2,
+     "Id": "79e8686108a5723eb52fb4f3a6d33a90",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Value0",
+      "Value": 0,
+      "DisplayName": {
+       "LocaleId": "en-US",
+       "Text": "no selection"
+      }
+     },{
+      "Name": "Value1",
+      "Value": 1,
+      "DisplayName": {
+       "LocaleId": "en-US",
+       "Text": "option 1"
+      }
+     },{
+      "Name": "Value2",
+      "Value": 2,
+      "DisplayName": {
+       "LocaleId": "en-US",
+       "Text": "option 2"
+      }
+     },{
+      "Name": "Value3",
+      "Value": 3,
+      "DisplayName": {
+       "LocaleId": "en-US",
+       "Text": "option 3"
+      }
+     },{
+      "Name": "Value4",
+      "Value": 4,
+      "DisplayName": {
+       "LocaleId": "en-US",
+       "Text": "option 4"
+      }
+     }]
+   }
+  Children:
+  - Name: ns=0;EnumValues
+    Type: BaseDataVariableType
+    DataType: EnumValueType
+    ModellingRule: None
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+    Value: [{"TypeId":{"Id":7594},"Body":{"Value":0,"DisplayName":{"LocaleId":"en-US","Text":"no selection"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":7594},"Body":{"Value":1,"DisplayName":{"LocaleId":"en-US","Text":"option 1"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":7594},"Body":{"Value":2,"DisplayName":{"LocaleId":"en-US","Text":"option 2"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":7594},"Body":{"Value":3,"DisplayName":{"LocaleId":"en-US","Text":"option 3"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":7594},"Body":{"Value":4,"DisplayName":{"LocaleId":"en-US","Text":"option 4"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+- Name: MyRecipe
+  Id: g=4f0ae57fcb4577fa6349c9a357faab0e
+  Type: BaseObjectType
+  Children:
+  - Name: sequence_1
+    Id: g=e8aad6b4b4551859ea7f722f75a33c85
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: sequence_2
+    Id: g=efe87a7b156d06cc8485b9fe91efc702
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: sequence_3
+    Id: g=4791877495ddd7b15a72fe9cb70bb2a1
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: sequence_4
+    Id: g=66bd3256c0b93ca30ed8b43dfb4b554f
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: sequence_5
+    Id: g=30bd81ae5369de6c391beb1570ca694e
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: sequence_6
+    Id: g=f06f8a830c1707bcc5c1b518b87de38d
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: sequence_7
+    Id: g=3aedc2ea32b69fa5849f9d8fc45e6f27
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: sequence_8
+    Id: g=e946272dcc6668174680cd6c13f4c85a
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: sequence_9
+    Id: g=bf25e4db1ca70b5f458a5d9ab782a59c
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: sequence_10
+    Id: g=0d65771204bb8a135c02f8cc831593a9
+    Type: BaseDataVariableType
+    DataType: Int32
